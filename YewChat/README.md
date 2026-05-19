@@ -21,12 +21,3 @@ This repository is divided to branches that correspond to the blog post sections
 * websockets-part2 - The code at the end of the WebSockets-Phase 2 section.
 
 ---
-
-### Screenshot:
-Web Chat/YewChat:
-
-![Web Chat on Websocket](image.png)
-
-Running Server:
-
-![Server running](image-2.png)
